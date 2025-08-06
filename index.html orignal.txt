@@ -1,0 +1,53 @@
+﻿<!-- Floating WhatsApp
+ Button -->
+
+<a href="https://wa.me/917408752999?text=Namaste%20Advocate%20Mishra%20ji%2C%20mujhe%20ek%20kanooni%20salah%20chahiye."
+ 
+   class="whatsapp-float"
+ 
+   target="_blank" 
+ 
+  title="Chat on WhatsApp">
+ 
+  💬
+
+</a>
+
+
+<style>
+
+.whatsapp-float {
+ 
+   position: fixed;
+  
+  bottom: 20px;
+
+    right: 20px;
+
+    background-color:
+ #25D366;
+  
+  color: white;
+ 
+   font-size: 28px;
+ 
+   padding: 12px 16px;
+
+    border-radius: 50%;
+  
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+ 
+   z-index: 1000;
+  
+  text-align: center;
+ 
+   text-decoration: none;
+}
+
+.whatsapp-float:hover {
+    background-color: #1ebe5d;
+
+}
+
+</style>
+
